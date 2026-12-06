@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>China Robot Pulse · An Atlas of 47 Real-World Robot Scenarios</title>
+<meta name="description" content="From humanoids finishing marathons and staffing car factories, to robot vacuums with arms, drones crossing bays and robot pharmacists — 47 real scenarios, 84 field videos. See how far China's robotics has come.">
+<style>/* 防闪烁首屏底色 */ html{background:#05070d}</style>
+<link rel="stylesheet" href="../assets/css/style.css?v=20261116">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='24' fill='%2338e1ff'/><rect x='28' y='30' width='44' height='36' rx='8' fill='%2304060b'/><circle cx='42' cy='48' r='6' fill='%2338e1ff'/><circle cx='58' cy='48' r='6' fill='%2338e1ff'/><rect x='46' y='14' width='8' height='12' rx='4' fill='%2304060b'/></svg>">
+</head>
+<body>
+
+<div class="progress-bar" id="progressBar"></div>
+
+<!-- ============ Nav ============ -->
+<nav class="nav">
+  <a class="nav-logo" href="#top" style="text-decoration:none;color:var(--txt)">
+    <span class="logo-dot">R</span>
+    China Robot Pulse<span class="en">中国机器人进行时</span>
+  </a>
+  <div class="nav-links" id="navLinks">
+    <a href="#data">By the Numbers</a>
+    <a href="#levels">The Maturity Map</a>
+    <a href="#scenes">Scene Atlas</a>
+    <a href="#timeline">Timeline</a>
+    <a href="#insight">Insights</a>
+  </div>
+  <span class="nav-clock" id="navClock">SYS.ONLINE</span>
+  <a class="lang-toggle" href="../index.html" title="切换到中文">中文</a>
+</nav>
+
+<!-- ============ Hero ============ -->
+<header class="hero" id="top">
+  <div class="hero-grid-floor"></div>
+  <div class="hero-orb orb-1"></div>
+  <div class="hero-orb orb-2"></div>
+  <div class="hero-orb orb-3"></div>
+  <div class="hero-scan"></div>
+
+  <div class="hero-inner">
+    <div class="hero-status"><span class="dot"></span>ROBOT&nbsp;INDEX&nbsp;//&nbsp;CHINA&nbsp;·&nbsp;2026&nbsp;·&nbsp;LIVE</div>
+    <h1>Chinese robots:<br><span class="grad">how far along</span> are they, really?</h1>
+    <div class="hero-sub-en">AN&nbsp;ATLAS&nbsp;OF&nbsp;47&nbsp;REAL-WORLD&nbsp;SCENARIOS&nbsp;—&nbsp;WITH&nbsp;84&nbsp;FIELD&nbsp;VIDEOS</div>
+    <p class="hero-desc">
+      No lab demos — only <b>things actually happening</b>: humanoids finishing half-marathons and clocking in at car plants;
+      robot vacuums growing arms to pick up your socks; drones flying takeout across bays; unmanned vans running the last mile.
+      This is a <b>living atlas of China's robotics in the field</b>, built for international readers.
+    </p>
+    <div class="hero-chips" id="heroChips"></div>
+    <div class="hero-cta">
+      <a class="btn btn-primary" href="#scenes">🤖 Enter the Scene Atlas</a>
+      <a class="btn btn-ghost" href="#levels">Skip to the answer: how mature?</a>
+    </div>
+  </div>
+
+  <div class="scroll-cue">SCROLL</div>
+</header>
+
+<!-- ============ Data ============ -->
+<section class="section" id="data">
+  <div class="sec-head rv">
+    <div class="sec-kicker">01 / DATA OVERVIEW</div>
+    <h2 class="sec-title">First, the numbers: <span class="grad">how fast robots are spreading in China</span></h2>
+    <p class="sec-desc">All figures come from public reporting and official statistics (as of 2026). Follow the "source" links on each card to verify.</p>
+  </div>
+  <div class="stats-grid" id="statsGrid"></div>
+</section>
+
+<!-- ============ Levels ============ -->
+<section class="section" id="levels">
+  <div class="sec-head rv">
+    <div class="sec-kicker">02 / MATURITY SPECTRUM</div>
+    <h2 class="sec-title">One spectrum answers: <span class="grad">"how far along are they?"</span></h2>
+    <p class="sec-desc">Every scenario is graded on a four-level maturity model. Progress differs wildly by track — <b style="color:var(--txt)">some already run as routinely as utilities, others just left the lab</b>. Click any entry to jump to its card.</p>
+  </div>
+  <div class="level-intro rv">
+    <span class="icon">📡</span>
+    <div><b>Overall read:</b> consumer robots (vacuums, restaurant bots, lawn mowers) are already at L3–L4, the global top tier by shipments; unmanned delivery and low-altitude aviation are scaling at L3; full-size humanoids are sprinting from L1 demos to L2 mass production — the main battleground of 2025–2026.</div>
+  </div>
+  <div class="spectrum" id="spectrum"></div>
+</section>
+
+<!-- ============ Scenes ============ -->
+<section class="section" id="scenes">
+  <div class="sec-head rv">
+    <div class="sec-kicker">03 / SCENE ATLAS</div>
+    <h2 class="sec-title">The atlas: <span class="grad">where robots actually work</span></h2>
+    <p class="sec-desc">Each card = one real deployment: what's new, key numbers, field imagery. Cards marked ▶ embed a field video — click to watch, with a one-line English caption underneath.</p>
+  </div>
+  <div class="filter-bar" id="filterBar"></div>
+  <div class="cards-grid" id="cardsGrid"></div>
+</section>
+
+<!-- ============ Timeline ============ -->
+<section class="section" id="timeline">
+  <div class="sec-head rv">
+    <div class="sec-kicker">04 / TIMELINE</div>
+    <h2 class="sec-title">Evolution timeline: <span class="grad">2024 → 2026</span></h2>
+    <p class="sec-desc">What happened these three years? Replay the key nodes in order.</p>
+  </div>
+  <div class="timeline" id="timelineList"></div>
+</section>
+
+<!-- ============ Insights ============ -->
+<section class="section" id="insight">
+  <div class="sec-head rv">
+    <div class="sec-kicker">05 / INSIGHT</div>
+    <h2 class="sec-title">Why it moves fast — <span class="grad">and the mountains still ahead</span></h2>
+  </div>
+  <div class="insight-grid" id="insightGrid"></div>
+</section>
+
+<!-- ============ Footer ============ -->
+<footer class="footer">
+  <div class="foot-logo">🤖 China Robot Pulse · 中国机器人进行时</div>
+  <p>This is a non-commercial educational atlas. All scenarios come from public reporting and official company materials; images and videos remain the property of their original owners and are shown here for reference with attribution. Please use each card's "source" link to reach the original publication.</p>
+  <p>The L1–L4 maturity grading is the editor's own judgment based on public information — corrections and debate are welcome. Data current as of <span id="updatedDate">2026-11</span>; the atlas is updated on an ongoing basis.</p>
+  <p>Built with vanilla HTML / CSS / JS — no external dependencies, works offline. Built with ⚡ by ZCode.</p>
+</footer>
+
+<button class="to-top" id="toTop" title="Back to top">↑</button>
+
+<!-- ============ Video modal ============ -->
+<div class="modal" id="videoModal">
+  <div class="modal-box">
+    <div class="modal-head">
+      <h3 id="modalTitle">Video</h3>
+      <button class="modal-close" id="modalClose">✕</button>
+    </div>
+    <div class="modal-tabs" id="modalTabs"></div>
+    <div class="modal-video" id="modalVideo"></div>
+    <div class="modal-note" id="modalNote"></div>
+  </div>
+</div>
+
+<script src="../assets/js/data-en.js?v=20261205"></script>
+<script src="../assets/js/site.js?v=20261205"></script>
+</body>
+</html>

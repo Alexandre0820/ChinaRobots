@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>中国机器人进行时 · 创新应用场景图鉴 | CHINA ROBOT PULSE</title>
+<meta name="description" content="从人形机器人跑马拉松、进厂拧螺丝，到扫地机长出机械臂、无人机跨越海湾——用 47 个真实应用场景、图片与视频，看清中国机器人已经进步到哪一层。">
+<style>/* 防闪烁首屏底色 */ html{background:#05070d}</style>
+<link rel="stylesheet" href="assets/css/style.css?v=20261116">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='24' fill='%2338e1ff'/><rect x='28' y='30' width='44' height='36' rx='8' fill='%2304060b'/><circle cx='42' cy='48' r='6' fill='%2338e1ff'/><circle cx='58' cy='48' r='6' fill='%2338e1ff'/><rect x='46' y='14' width='8' height='12' rx='4' fill='%2304060b'/></svg>">
+</head>
+<body>
+
+<div class="progress-bar" id="progressBar"></div>
+
+<!-- ============ 导航 ============ -->
+<nav class="nav">
+  <a class="nav-logo" href="#top" style="text-decoration:none;color:var(--txt)">
+    <span class="logo-dot">R</span>
+    中国机器人进行时<span class="en">ROBOT&nbsp;PULSE&nbsp;·&nbsp;CN</span>
+  </a>
+  <div class="nav-links" id="navLinks">
+    <a href="#data">数据总览</a>
+    <a href="#levels">进步到哪层</a>
+    <a href="#scenes">场景图鉴</a>
+    <a href="#timeline">时间线</a>
+    <a href="#insight">深度观察</a>
+  </div>
+  <span class="nav-clock" id="navClock">SYS.ONLINE</span>
+  <a class="lang-toggle" href="en/index.html" title="Switch to English">EN</a>
+</nav>
+
+<!-- ============ Hero ============ -->
+<header class="hero" id="top">
+  <div class="hero-grid-floor"></div>
+  <div class="hero-orb orb-1"></div>
+  <div class="hero-orb orb-2"></div>
+  <div class="hero-orb orb-3"></div>
+  <div class="hero-scan"></div>
+
+  <div class="hero-inner">
+    <div class="hero-status"><span class="dot"></span>ROBOT&nbsp;INDEX&nbsp;//&nbsp;CHINA&nbsp;·&nbsp;2026&nbsp;·&nbsp;LIVE</div>
+    <h1>中国机器人，<br>已经<span class="grad">进步到哪一层</span>了？</h1>
+    <div class="hero-sub-en">CHINA&nbsp;ROBOT&nbsp;PULSE&nbsp;—&nbsp;FIELD&nbsp;REPORT&nbsp;OF&nbsp;47&nbsp;SCENARIOS</div>
+    <p class="hero-desc">
+      不聊实验室demo，只看<b>真实正在发生的事</b>：人形机器人跑完半马、进车厂拧螺丝；
+      扫地机长出机械臂替你捡袜子；无人机跨海送咖啡，无人车替快递员跑完最后一公里。
+      这里是一份<b>持续更新的中国机器人应用场景图鉴</b>。
+    </p>
+    <div class="hero-chips" id="heroChips"></div>
+    <div class="hero-cta">
+      <a class="btn btn-primary" href="#scenes">🤖 进入场景图鉴</a>
+      <a class="btn btn-ghost" href="#levels">先看结论：进步到哪层</a>
+    </div>
+  </div>
+
+  <div class="scroll-cue">SCROLL</div>
+</header>
+
+<!-- ============ 数据总览 ============ -->
+<section class="section" id="data">
+  <div class="sec-head rv">
+    <div class="sec-kicker">01 / DATA OVERVIEW</div>
+    <h2 class="sec-title">先看数字：<span class="grad">机器人在中国的渗透速度</span></h2>
+    <p class="sec-desc">以下数据均来自公开报道与官方统计（截至 2026 年），点击卡片下方的来源链接可溯源。</p>
+  </div>
+  <div class="stats-grid" id="statsGrid"></div>
+</section>
+
+<!-- ============ 进步到哪一层 ============ -->
+<section class="section" id="levels">
+  <div class="sec-head rv">
+    <div class="sec-kicker">02 / MATURITY SPECTRUM</div>
+    <h2 class="sec-title">一张光谱，回答<span class="grad">"进步到哪一层"</span></h2>
+    <p class="sec-desc">我们把每个应用场景放进四级成熟度模型：不同赛道的进度差异极大——<b style="color:var(--txt)">有的已经像水电一样日常，有的刚刚走出实验室</b>。点击词条可跳转到对应场景卡片。</p>
+  </div>
+  <div class="level-intro rv">
+    <span class="icon">📡</span>
+    <div><b>总体判断：</b>消费级机器人（扫地、送餐、割草）已经跑进 L3–L4，是全球出货量第一梯队；无人配送与低空在 L3 加速铺开；人形机器人整机正从 L1 演示冲向 L2 量产落地——这正是 2025–2026 年最热闹的主战场。</div>
+  </div>
+  <div class="spectrum" id="spectrum"></div>
+</section>
+
+<!-- ============ 场景图鉴 ============ -->
+<section class="section" id="scenes">
+  <div class="sec-head rv">
+    <div class="sec-kicker">03 / SCENE ATLAS</div>
+    <h2 class="sec-title">场景图鉴：<span class="grad">机器人正在哪里上班</span></h2>
+    <p class="sec-desc">每张卡片 = 一个真实落地场景：创新点 + 关键数据 + 实拍图片，标 ▶ 的卡片内嵌 B 站视频，点击即可观看。</p>
+  </div>
+  <div class="filter-bar" id="filterBar"></div>
+  <div class="cards-grid" id="cardsGrid"></div>
+</section>
+
+<!-- ============ 时间线 ============ -->
+<section class="section" id="timeline">
+  <div class="sec-head rv">
+    <div class="sec-kicker">04 / TIMELINE</div>
+    <h2 class="sec-title">进化时间线：<span class="grad">2024 → 2026</span></h2>
+    <p class="sec-desc">这三年发生了什么？按时间轴回放关键节点。</p>
+  </div>
+  <div class="timeline" id="timelineList"></div>
+</section>
+
+<!-- ============ 深度观察 ============ -->
+<section class="section" id="insight">
+  <div class="sec-head rv">
+    <div class="sec-kicker">05 / INSIGHT</div>
+    <h2 class="sec-title">为什么跑得快？<span class="grad">以及还要翻过哪些山</span></h2>
+  </div>
+  <div class="insight-grid" id="insightGrid"></div>
+</section>
+
+<!-- ============ 页脚 ============ -->
+<footer class="footer">
+  <div class="foot-logo">🤖 中国机器人进行时 · CHINA ROBOT PULSE</div>
+  <p>本页是一份公益性质的科普整理：所有场景均来自公开新闻报道与公司官方资料，图片与视频版权归原作者及原媒体所有，仅作信息展示与来源标注，不用于商业用途；如需引用请点击各卡片"来源"查看原文。</p>
+  <p>成熟度分级（L1–L4）为编者基于公开信息的独立判断，欢迎讨论指正。数据截至 <span id="updatedDate">2026-11</span>，内容会持续更新。</p>
+  <p>页面采用原生 HTML / CSS / JS 构建，无外部依赖，可直接离线打开。Built with ⚡ by ZCode.</p>
+</footer>
+
+<button class="to-top" id="toTop" title="回到顶部">↑</button>
+
+<!-- ============ 视频弹窗 ============ -->
+<div class="modal" id="videoModal">
+  <div class="modal-box">
+    <div class="modal-head">
+      <h3 id="modalTitle">视频</h3>
+      <button class="modal-close" id="modalClose">✕</button>
+    </div>
+    <div class="modal-tabs" id="modalTabs"></div>
+    <div class="modal-video" id="modalVideo"></div>
+    <div class="modal-note" id="modalNote"></div>
+  </div>
+</div>
+
+<script src="assets/js/data.js?v=20261205"></script>
+<script src="assets/js/site.js?v=20261205"></script>
+</body>
+</html>
