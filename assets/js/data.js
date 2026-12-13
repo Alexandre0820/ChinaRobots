@@ -37,8 +37,8 @@ window.CRP = {
   },
 
   heroChips: [
-    { num: "48", label: "个真实落地场景" },
-    { num: "85", label: "段实拍视频" },
+    { num: "50", label: "个真实落地场景" },
+    { num: "87", label: "段实拍视频" },
     { num: "6", label: "大场景板块" }
   ],
 
@@ -637,6 +637,19 @@ window.CRP = {
       source: "https://m.36kr.com/p/4070571639067782",
       weight: 79
     },
+    {
+      id: "tianjin_port", cat: "extreme",
+      title: "近百辆无人集卡，跑在全球首个零碳码头",
+      company: "天津港 C 段智能化集装箱码头", place: "天津·北疆港区", date: "2026-06",
+      level: 4, levelNote: "2021 年投产，常态生产",
+      desc: "天津港北疆港区 C 段 2021 年 10 月投产，是全球首个「智慧零碳」集装箱码头：近百辆无人驾驶电动集卡沿着预定轨迹行驶，与人工智能运输机器人（ART）配合完成集装箱的装卸转运。天津港称，这是全球规模最大的无人驾驶电动集卡车队，已实现规模化运行。码头之外，2025 年天津港完成货物吞吐量 5.95 亿吨、集装箱 2403 万标准箱，位列全球港口前十——这套自动化系统不是在演示，是在跑真实的生产节拍。",
+      stats: [["近百辆", "无人驾驶电动集卡"], ["全球最大", "无人集卡车队规模"]],
+      img: "tianjin_port.jpg",
+      video: "BV1tHoXBMEqk", videoTitle: "央视纪录：全球首座「智慧零碳」码头在天津",
+      videoEn: "Nearly 100 driverless electric trucks shuttle containers at Tianjin Port's Section C terminal, the world's first 'smart zero-carbon' container terminal, working alongside autonomous transport robots.",
+      source: "https://www.cnr.cn/tj/tjtt/20260605/t20260605_527648480.shtml",
+      weight: 88
+    },
 
     /* ================ 出海·全球 ================ */
     {
@@ -653,6 +666,20 @@ window.CRP = {
       videoEn: "Unitree G1 robots and Chengdu dancer Wu Yufei on America's Got Talent: a unanimous yes at the audition, Sofía Vergara's Golden Buzzer in the quarterfinal, a place in the finale.",
       source: "https://news.mydrivers.com/1/1169/1169359.htm",
       weight: 93
+    },
+    {
+      id: "leapting_solar", cat: "global",
+      title: "光伏板上的清扫工，卖到了印度 18GW",
+      company: "丽天智能 LEAPTING", place: "印度拉贾斯坦邦、安得拉邦、卡纳塔克邦", date: "2026-12",
+      level: 3, levelNote: "印度细分市场第一（Mercom）",
+      desc: "12 月，丽天智能与印度可再生能源企业 ReNew 再签 2,400 台 G1 智能组件清扫机器人采购协议，双方累计合作规模到 2GW；这批设备将陆续部署到拉贾斯坦邦、安得拉邦、卡纳塔克邦的光伏电站。G1 走无水干式清洁、全自动无人作业，正对着缺水地区人工清扫效率低、用水贵、还有人身安全风险的老问题。12 月 8 日它还签下 Aright Energy 拉贾斯坦邦 Nokh 的 276MWp 电站，近千台 G1 PLUS。截至目前，丽天智能的机器人累计应用覆盖全球 28GW 光伏电站，其中印度 18GW；按 Mercom India 的排名，它 2024 年上半年在印度太阳能板智能清洁机器人市场居首。",
+      stats: [["2,400台", "与 ReNew 新签采购协议"], ["28GW", "累计覆盖光伏电站"]],
+      img: "leapting_solar.jpg",
+      yt: "DIowRmmyJhg",
+      ytNote: "现场实拍：印度光伏电站里的组件清扫机器人（#leapting）。",
+      videoEn: "LEAPTING's G1 cleaning robot working a solar array. India's ReNew has ordered 2,400 more units, and the company says its robots now cover 28 GW of PV plants worldwide.",
+      source: "https://robot.ofweek.com/2026-12/ART-8321204-8120-30716139.html",
+      weight: 90
     },
     {
       id: "xiaomi_apartment", cat: "global",

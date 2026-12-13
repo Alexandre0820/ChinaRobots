@@ -36,8 +36,8 @@ window.CRP = {
   },
 
   heroChips: [
-    { num: "48", label: "real-world scenarios" },
-    { num: "85", label: "field videos" },
+    { num: "50", label: "real-world scenarios" },
+    { num: "87", label: "field videos" },
     { num: "6", label: "industry tracks" }
   ],
 
@@ -636,6 +636,19 @@ window.CRP = {
       source: "https://m.36kr.com/p/4070571639067782",
       weight: 79
     },
+    {
+      id: "tianjin_port", cat: "extreme",
+      title: "Nearly 100 driverless trucks run the world's first zero-carbon terminal",
+      company: "Tianjin Port, Section C container terminal", place: "Beijiang port area, Tianjin", date: "2026-06",
+      level: 4, levelNote: "Running since 2021, routine production",
+      desc: "Opened in October 2021, Section C of Tianjin Port's Beijiang area is billed as the world's first 'smart zero-carbon' container terminal: nearly 100 driverless electric trucks run fixed routes, working with autonomous transport robots (ARTs) to move containers between quay and yard. Tianjin Port calls it the largest driverless electric truck fleet in the world, and it runs at production pace rather than in a demo. The port as a whole moved 595 million tonnes of cargo and 24.03 million TEU in 2025, ranking in the global top ten.",
+      stats: [["Nearly 100", "driverless electric trucks"], ["World's largest", "driverless truck fleet"]],
+      img: "tianjin_port.jpg",
+      video: "BV176CGYjEfU", videoTitle: "CGTN: inside the world's first smart zero-carbon terminal",
+      videoEn: "Nearly 100 driverless electric trucks shuttle containers at Tianjin Port's Section C terminal, the world's first 'smart zero-carbon' container terminal, working alongside autonomous transport robots.",
+      source: "https://www.cnr.cn/tj/tjtt/20260605/t20260605_527648480.shtml",
+      weight: 88
+    },
 
     /* ============ Going Global ============ */
     {
@@ -652,6 +665,20 @@ window.CRP = {
       videoEn: "Unitree G1 robots and Chengdu dancer Wu Yufei on America's Got Talent: a unanimous yes at the audition, Sofía Vergara's Golden Buzzer in the quarterfinal, a place in the finale.",
       source: "https://news.mydrivers.com/1/1169/1169359.htm",
       weight: 93
+    },
+    {
+      id: "leapting_solar", cat: "global",
+      title: "Solar-panel cleaners from China, now on 18 GW of Indian plants",
+      company: "LEAPTING", place: "Rajasthan, Andhra Pradesh, Karnataka, India", date: "2026-12",
+      level: 3, levelNote: "No.1 in its Indian segment (Mercom)",
+      desc: "In December LEAPTING signed a further 2,400 G1 module-cleaning robots with India's ReNew, taking cumulative cooperation to 2 GW; the units go out to plants in Rajasthan, Andhra Pradesh and Karnataka. The G1 cleans dry and unmanned, aimed at the old problem in water-scarce regions: manual cleaning is slow, water is expensive, and sending people onto the arrays is a safety risk. On December 8 the company also signed Aright Energy for nearly 1,000 G1 PLUS units at a 276 MWp plant in Nokh, Rajasthan. LEAPTING says its robots now cover 28 GW of PV plants worldwide, 18 GW of that in India, where Mercom India ranked it first in the solar-panel cleaning segment in the first half of 2024.",
+      stats: [["2,400", "G1 units ordered by ReNew"], ["28 GW", "PV capacity covered worldwide"]],
+      img: "leapting_solar.jpg",
+      yt: "DIowRmmyJhg",
+      ytNote: "Field footage: a module-cleaning robot working a solar plant in India.",
+      videoEn: "LEAPTING's G1 cleaning robot working a solar array. India's ReNew has ordered 2,400 more units, and the company says its robots now cover 28 GW of PV plants worldwide.",
+      source: "https://robot.ofweek.com/2026-12/ART-8321204-8120-30716139.html",
+      weight: 90
     },
     {
       id: "xiaomi_apartment", cat: "global",
