@@ -37,8 +37,8 @@ window.CRP = {
   },
 
   heroChips: [
-    { num: "47", label: "个真实落地场景" },
-    { num: "84", label: "段实拍视频" },
+    { num: "48", label: "个真实落地场景" },
+    { num: "85", label: "段实拍视频" },
     { num: "6", label: "大场景板块" }
   ],
 
@@ -139,6 +139,19 @@ window.CRP = {
       videoEn: "AgiBot official: G2 robots working side by side with human workers on an electronics factory floor.",
       source: "https://www.ithome.com/1/030/364.htm",
       weight: 96
+    },
+    {
+      id: "agibot_huatian", cat: "embodied",
+      title: "芯片封测线上，72 个料口交给机器人",
+      company: "智元 × 华天科技 × 华智天成", place: "南京·华天科技封测车间", date: "2026-12",
+      level: 2, levelNote: "单厂并线，向更多封测工序复制",
+      desc: "12 月 8 日，首批精灵 G2 在华天科技南京工厂的芯片测试产线并线，基本不改动原有产线布局：调度系统接入工厂既有的 OneIT 信息系统，AGV 负责料架转运，G2 守在测试机台旁取放。方案覆盖 6 类料口动作、72 个不同料口，单摞料盘取放节拍不超过 25 秒。真正难的是精度：料盘放进料口的容差不到 0.7 毫米，约一枚硬币厚度的三分之一；封测产线对成功率的要求从 99.9% 起步、最终要到 99.999%，相当于十万次里最多失手一次。支撑它的是智元自研的真机强化学习算法 BEE、定制防静电夹爪，以及机台报警后自动取出重放的恢复闭环。",
+      stats: [["72个", "覆盖的不同料口"], ["<0.7mm", "料盘放置容差"]],
+      img: "agibot_huatian.jpg",
+      video: "BV1kZCvzaEvV", videoTitle: "机器人快讯：G2 并线华天南京封测线（12 秒）",
+      videoEn: "The first Genie G2 robots go onto the chip-testing line at Huatian Technology's Nanjing plant: 72 tray ports, under 0.7 mm of placement tolerance, and a target of one miss in 100,000 cycles.",
+      source: "https://www.chuangyingshe.com/2026/12/10/agibot-huatian-chip-testing/",
+      weight: 94
     },
     {
       id: "robot_boxing", cat: "embodied",
@@ -754,10 +767,11 @@ window.CRP = {
     { date: "2026-09", title: "机器人进了主题乐园，也上了美国达人秀", desc: "长隆飞船乐园 300 多台机器人上岗；宇树携手成都舞团闯进《美国达人秀》决赛。" },
     { date: "2026-11", title: "雷军发布「机器人管家」", desc: "小米人形机器人入住青年公寓做家务，视频在 X 上全球刷屏。" },
     { date: "2026-11", title: "机器人造手机", desc: "智元数十台精灵 G2 进驻蓝思手机测试产线，3C 场景标准化部署启动。" },
-        { date: "2026-11", title: "便利店 24 小时全机器人值守", desc: "智元 6 台精灵 G2 完成 1730 项真实任务，零人工干预。" },
+        { date: "2026-11", title: "便利店 24 小时全机器人值守", desc: "智元 6 台精灵 G2 完成 1730 项真实任务，智元称全程无人在环。" },
     { date: "2026-11", title: "建筑机器人拿下超亿元融资", desc: "蔚建科技完成超亿元 B 轮融资：抹灰机器人已市场化运营，赛道从「能干活」卷向「易使用」。" },
     { date: "2026-11", title: "151 台机器人齐舞破吉尼斯", desc: "APEC 周的深圳：十天之内，齐舞纪录从智元 110 台刷到 151 台，两度易主。" },
-    { date: "2026-11", title: "Robotaxi 前排不再坐人", desc: "小鹏在广州启动主驾无人载客体验，从前排有人到前排无人用了 8 个月。" }
+    { date: "2026-11", title: "Robotaxi 前排不再坐人", desc: "小鹏在广州启动主驾无人载客体验，从前排有人到前排无人用了 8 个月。" },
+    { date: "2026-12", title: "客户团队一周完成机器人并线", desc: "领益智造依托智元 Genie Studio，自主完成 AOI 产线部署，从开箱到并线一周，智元未派驻工程师；行业常规约一个月。" },
   ],
 
   insights: [

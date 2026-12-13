@@ -36,8 +36,8 @@ window.CRP = {
   },
 
   heroChips: [
-    { num: "47", label: "real-world scenarios" },
-    { num: "84", label: "field videos" },
+    { num: "48", label: "real-world scenarios" },
+    { num: "85", label: "field videos" },
     { num: "6", label: "industry tracks" }
   ],
 
@@ -138,6 +138,19 @@ window.CRP = {
       videoEn: "AgiBot official: G2 robots working side by side with human workers on an electronics factory floor.",
       source: "https://www.ithome.com/1/030/364.htm",
       weight: 96
+    },
+    {
+      id: "agibot_huatian", cat: "embodied",
+      title: "72 tray ports on a chip-test line, handed to a humanoid",
+      company: "AgiBot × Huatian Technology × Huazhi Tiancheng", place: "Huatian's packaging & test plant, Nanjing", date: "2026-12",
+      level: 2, levelNote: "One plant on line, with plans to copy across test steps",
+      desc: "On December 8 the first Genie G2 robots went onto the chip-testing line at Huatian Technology's Nanjing plant with almost no change to the existing layout: a scheduling system plugs into the plant's OneIT system, AGVs move the tray racks, and the G2 works the machine side, loading, replenishing empty trays and unloading tested ones. The solution covers six kinds of port actions across 72 different ports, at 25 seconds or less per stack. The hard part is tolerance: trays must seat with under 0.7 mm of clearance, about a third of a coin's thickness, and packaging-test lines ask for success rates that start at 99.9% and end at 99.999%, one miss in 100,000. It runs on BEE, AgiBot's real-machine reinforcement-learning algorithm, custom anti-static grippers, and a loop that automatically re-picks when a machine alarm fires.",
+      stats: [["72", "different tray ports"], ["<0.7 mm", "placement tolerance"]],
+      img: "agibot_huatian.jpg",
+      video: "BV1kZCvzaEvV", videoTitle: "News flash: G2 goes onto Huatian's Nanjing test line (12s)",
+      videoEn: "The first Genie G2 robots go onto the chip-testing line at Huatian Technology's Nanjing plant: 72 tray ports, under 0.7 mm of placement tolerance, and a target of one miss in 100,000 cycles.",
+      source: "https://www.chuangyingshe.com/2026/12/10/agibot-huatian-chip-testing/",
+      weight: 94
     },
     {
       id: "robot_boxing", cat: "embodied",
@@ -753,10 +766,11 @@ window.CRP = {
     { date: "2026-09", title: "Robots enter a theme park, and America's Got Talent", desc: "300+ AgiBot robots start work at Chimelong Spaceship Park; Unitree and a Chengdu dance troupe reach the AGT final." },
     { date: "2026-11", title: "Lei Jun posts the 'robot butler'", desc: "Xiaomi's humanoid starts housekeeping in company apartments; the X post goes viral worldwide." },
     { date: "2026-11", title: "Robots build phones", desc: "Dozens of AgiBot G2 robots start work on Lens Technology's phone-testing line — standardized 3C deployment begins." },
-    { date: "2026-11", title: "A convenience store staffed only by robots", desc: "Six AgiBot G2s complete 1,730 real tasks in 24 hours with zero human help." },
+    { date: "2026-11", title: "A convenience store staffed only by robots", desc: "Six AgiBot G2s complete 1,730 real tasks in 24 hours; AgiBot says no human was in the loop." },
     { date: "2026-11", title: "A construction robot startup raises 100M+ yuan", desc: "Weijian closes a 100M+ yuan Series B — its plastering robot is already in commercial service as the track shifts from 'can work' to 'easy to use'." },
     { date: "2026-11", title: "151 robots dance into Guinness", desc: "APEC week in Shenzhen: the dancing-humanoid record jumps from 110 to 151 within ten days." },
-    { date: "2026-11", title: "A robotaxi with nobody in the front seat", desc: "XPENG starts passenger rides with an empty driver's seat in Guangzhou, eight months after testing with a safety operator." }
+    { date: "2026-11", title: "A robotaxi with nobody in the front seat", desc: "XPENG starts passenger rides with an empty driver's seat in Guangzhou, eight months after testing with a safety operator." },
+    { date: "2026-12", title: "The customer's own team brings a robot line up in a week", desc: "Lingyi iTech deployed AgiBot G2 on an AOI line itself, from unboxing to running in one week, with no vendor engineers on site; the usual vendor-led route takes about a month." },
   ],
 
   insights: [
