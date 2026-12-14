@@ -36,8 +36,8 @@ window.CRP = {
   },
 
   heroChips: [
-    { num: "50", label: "real-world scenarios" },
-    { num: "87", label: "field videos" },
+    { num: "51", label: "real-world scenarios" },
+    { num: "89", label: "field videos" },
     { num: "6", label: "industry tracks" }
   ],
 
@@ -151,6 +151,21 @@ window.CRP = {
       videoEn: "The first Genie G2 robots go onto the chip-testing line at Huatian Technology's Nanjing plant: 72 tray ports, under 0.7 mm of placement tolerance, and a target of one miss in 100,000 cycles.",
       source: "https://www.chuangyingshe.com/2026/12/10/agibot-huatian-chip-testing/",
       weight: 94
+    },
+    {
+      id: "unitree_robotskills", cat: "embodied",
+      title: "Teaching a robot a new trick is now a Markdown file",
+      company: "Unitree RobotSkills", place: "Hangzhou · open-sourced", date: "2026-12",
+      level: 1, levelNote: "Official open-source framework, tested on real hardware",
+      desc: "On December 11 Unitree fully open-sourced RobotSkills: a skill is a single SKILL.md file plus its code tools, and once hooked to an AI agent such as Codex or Claude Code it runs on a real robot — no data collection, no model training. The repository shipped with 18 skills across 15 kinds of task, all validated on real hardware: folding laundry, playing Chinese chess, playing Go, painting, making a sandwich, tidying a bathroom, putting shoes on a rack. It works on the R1-D, R1-7a and G1-D robots and accepts DeepSeek, Qwen, Claude, GPT and other model families, under Apache 2.0. The way you teach robots new tricks is turning from training runs into writing docs.",
+      stats: [["18 skills", "across 15 kinds of task"], ["0", "data collection or training per new task"]],
+      img: "unitree_robotskills.jpg",
+      video: "BV1MRCtzHEDW", videoTitle: "Unitree official: RobotSkills fully open-sourced",
+      yt: "-fgTYV2K5ZQ",
+      ytNote: "Unitree official: RobotSkills fully open-sourced — 18 skills, no data collection or training.",
+      videoEn: "Unitree open-sourced RobotSkills: a skill is one Markdown file plus code tools. Hook it to an AI agent and a real robot folds laundry, plays chess or makes a sandwich — no data collection, no training.",
+      source: "https://github.com/unitreerobotics/unitree_robotskills",
+      weight: 95
     },
     {
       id: "robot_boxing", cat: "embodied",
@@ -797,6 +812,7 @@ window.CRP = {
     { date: "2026-11", title: "A construction robot startup raises 100M+ yuan", desc: "Weijian closes a 100M+ yuan Series B — its plastering robot is already in commercial service as the track shifts from 'can work' to 'easy to use'." },
     { date: "2026-11", title: "151 robots dance into Guinness", desc: "APEC week in Shenzhen: the dancing-humanoid record jumps from 110 to 151 within ten days." },
     { date: "2026-11", title: "A robotaxi with nobody in the front seat", desc: "XPENG starts passenger rides with an empty driver's seat in Guangzhou, eight months after testing with a safety operator." },
+    { date: "2026-12", title: "Unitree open-sources its robot skill library", desc: "RobotSkills goes live: one Markdown file per skill, ready to run on real robots via AI agents, 18 skills at launch." },
     { date: "2026-12", title: "The customer's own team brings a robot line up in a week", desc: "Lingyi iTech deployed AgiBot G2 on an AOI line itself, from unboxing to running in one week, with no vendor engineers on site; the usual vendor-led route takes about a month." },
   ],
 

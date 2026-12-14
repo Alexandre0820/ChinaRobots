@@ -37,8 +37,8 @@ window.CRP = {
   },
 
   heroChips: [
-    { num: "50", label: "个真实落地场景" },
-    { num: "87", label: "段实拍视频" },
+    { num: "51", label: "个真实落地场景" },
+    { num: "89", label: "段实拍视频" },
     { num: "6", label: "大场景板块" }
   ],
 
@@ -152,6 +152,21 @@ window.CRP = {
       videoEn: "The first Genie G2 robots go onto the chip-testing line at Huatian Technology's Nanjing plant: 72 tray ports, under 0.7 mm of placement tolerance, and a target of one miss in 100,000 cycles.",
       source: "https://www.chuangyingshe.com/2026/12/10/agibot-huatian-chip-testing/",
       weight: 94
+    },
+    {
+      id: "unitree_robotskills", cat: "embodied",
+      title: "教机器人新本事，现在靠写一个技能文件",
+      company: "宇树科技 Unitree RobotSkills", place: "杭州 · 开源上线", date: "2026-12",
+      level: 1, levelNote: "官方开源 · 真机实测的开发者框架",
+      desc: "12 月 11 日宇树全面开源 RobotSkills 技能框架：一个技能就是一个 SKILL.md 加配套代码工具，接上 Codex、Claude Code 这类 AI Agent 就能在真机上执行，不用采数据、不用训模型。仓库首发 18 个技能、覆盖 15 类任务——叠衣服、下象棋、下围棋、画画、做三明治、收拾浴室、晾衣服归位，全部真机验证过；R1-D、R1-7a、G1-D 三款机器人可用，DeepSeek、Qwen、Claude、GPT 等模型都能接。社区可以照着格式自己写技能往上加，按 Apache 2.0 开源。教机器人新本事的方式，正在从「炼丹」变成「写文档」。",
+      stats: [["18个", "开源技能 · 15 类任务"], ["0", "新任务所需的数据采集与训练"]],
+      img: "unitree_robotskills.jpg",
+      video: "BV1MRCtzHEDW", videoTitle: "宇树官方：RobotSkills 全面开源，持续更新",
+      yt: "-fgTYV2K5ZQ",
+      ytNote: "Unitree official: RobotSkills fully open-sourced — 18 skills, no data collection or training.",
+      videoEn: "Unitree open-sourced RobotSkills: a skill is one Markdown file plus code tools. Hook it to an AI agent and a real robot folds laundry, plays chess or makes a sandwich — no data collection, no training.",
+      source: "https://github.com/unitreerobotics/unitree_robotskills",
+      weight: 95
     },
     {
       id: "robot_boxing", cat: "embodied",
@@ -798,6 +813,7 @@ window.CRP = {
     { date: "2026-11", title: "建筑机器人拿下超亿元融资", desc: "蔚建科技完成超亿元 B 轮融资：抹灰机器人已市场化运营，赛道从「能干活」卷向「易使用」。" },
     { date: "2026-11", title: "151 台机器人齐舞破吉尼斯", desc: "APEC 周的深圳：十天之内，齐舞纪录从智元 110 台刷到 151 台，两度易主。" },
     { date: "2026-11", title: "Robotaxi 前排不再坐人", desc: "小鹏在广州启动主驾无人载客体验，从前排有人到前排无人用了 8 个月。" },
+    { date: "2026-12", title: "宇树开源机器人技能库", desc: "RobotSkills 上线：一个 Markdown 文件就是一个技能，接入 Agent 真机即用，首发 18 个技能。" },
     { date: "2026-12", title: "客户团队一周完成机器人并线", desc: "领益智造依托智元 Genie Studio，自主完成 AOI 产线部署，从开箱到并线一周，智元未派驻工程师；行业常规约一个月。" },
   ],
 
