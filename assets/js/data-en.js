@@ -36,8 +36,8 @@ window.CRP = {
   },
 
   heroChips: [
-    { num: "51", label: "real-world scenarios" },
-    { num: "89", label: "field videos" },
+    { num: "52", label: "real-world scenarios" },
+    { num: "91", label: "field videos" },
     { num: "6", label: "industry tracks" }
   ],
 
@@ -166,6 +166,21 @@ window.CRP = {
       videoEn: "Unitree open-sourced RobotSkills: a skill is one Markdown file plus code tools. Hook it to an AI agent and a real robot folds laundry, plays chess or makes a sandwich — no data collection, no training.",
       source: "https://github.com/unitreerobotics/unitree_robotskills",
       weight: 95
+    },
+    {
+      id: "robots_build_robots", cat: "embodied",
+      title: "Robots are now building other robots",
+      company: "X-Humanoid 'TianYi' wheeled arm × 'Embodied Tien Kung 3.0'", place: "Pilot validation platform, Beijing E-Town", date: "2026-12",
+      level: 2, levelNote: "Pilot line running; volume manufacturing still ahead",
+      desc: "On December 19, at its Global Ecosystem Partner Conference, the Beijing Innovation Center of Humanoid Robotics switched to a live feed from its pilot validation platform: a TianYi wheeled-arm robot was assembling parts of the Embodied Tien Kung 3.0 humanoid, autonomously handling seven core precision operations including head-bearing press-fitting, core-component mounting and aviation-connector assembly. The feed also showed chip insertion, fine-screw picking and placement, and rear-battery installation. The platform, launched on January 29, covers about 9,700 square metres with 500 sets of trial and test equipment, has a planned annual capacity of 5,000 sets, and averages about one hour per complete humanoid. Unlike fixed-tooling lines, it uses force sensing to adapt between tasks; CTO Tang Jian stresses that all optimisation stays inside engineer-locked safety limits and that the result validates the route, not yet mass commercial production.",
+      stats: [["7", "core precision operations"], ["~1 hour", "per complete humanoid"]],
+      img: "robots_build_robots.jpg",
+      video: "BV1ZAUdztErh", videoTitle: "Line breakdown: TianYi fitting a battery and bearings for Tien Kung 3.0",
+      yt: "mVZqa_GEAP8",
+      ytNote: "XRoboHub: X-Humanoid robots helping build their own kind.",
+      videoEn: "At Beijing's pilot validation platform, a TianYi wheeled-arm robot assembles components of the Tien Kung 3.0 humanoid — seven precision operations including bearing press-fitting, chip insertion and connector assembly.",
+      source: "https://www.stdaily.com/web/2026-12/22/content_633817.html",
+      weight: 97
     },
     {
       id: "robot_boxing", cat: "embodied",
@@ -812,6 +827,7 @@ window.CRP = {
     { date: "2026-11", title: "A construction robot startup raises 100M+ yuan", desc: "Weijian closes a 100M+ yuan Series B — its plastering robot is already in commercial service as the track shifts from 'can work' to 'easy to use'." },
     { date: "2026-11", title: "151 robots dance into Guinness", desc: "APEC week in Shenzhen: the dancing-humanoid record jumps from 110 to 151 within ten days." },
     { date: "2026-11", title: "A robotaxi with nobody in the front seat", desc: "XPENG starts passenger rides with an empty driver's seat in Guangzhou, eight months after testing with a safety operator." },
+    { date: "2026-12", title: "Robots start building other robots", desc: "Beijing's pilot platform goes on screen: a TianYi wheeled arm performs seven precision assembly operations on the Tien Kung 3.0 humanoid, about one hour per unit." },
     { date: "2026-12", title: "Unitree open-sources its robot skill library", desc: "RobotSkills goes live: one Markdown file per skill, ready to run on real robots via AI agents, 18 skills at launch." },
     { date: "2026-12", title: "The customer's own team brings a robot line up in a week", desc: "Lingyi iTech deployed AgiBot G2 on an AOI line itself, from unboxing to running in one week, with no vendor engineers on site; the usual vendor-led route takes about a month." },
   ],

@@ -37,8 +37,8 @@ window.CRP = {
   },
 
   heroChips: [
-    { num: "51", label: "个真实落地场景" },
-    { num: "89", label: "段实拍视频" },
+    { num: "52", label: "个真实落地场景" },
+    { num: "91", label: "段实拍视频" },
     { num: "6", label: "大场景板块" }
   ],
 
@@ -167,6 +167,21 @@ window.CRP = {
       videoEn: "Unitree open-sourced RobotSkills: a skill is one Markdown file plus code tools. Hook it to an AI agent and a real robot folds laundry, plays chess or makes a sandwich — no data collection, no training.",
       source: "https://github.com/unitreerobotics/unitree_robotskills",
       weight: 95
+    },
+    {
+      id: "robots_build_robots", cat: "embodied",
+      title: "机器人开始造机器人了",
+      company: "北京人形机器人创新中心「天轶」轮臂 ×「具身天工 3.0」", place: "北京亦庄 · 中试验证平台", date: "2026-12",
+      level: 2, levelNote: "中试平台运行，距大规模量产仍有距离",
+      desc: "12 月 19 日，北京人形机器人创新中心在全球生态伙伴大会现场连线中试验证平台：天轶轮臂机器人正在给具身天工 3.0 做部件组装，自主完成头部轴承压装、核心部件安装、航插头装配等 7 项核心精密作业，画面里还能看到芯片插入、精细螺丝抓取放置、背部小电池安装。这座 1 月 29 日启动的中试平台占地约 9700 平方米，配备 500 台套试制与测试设备，规划年产 5000 台套，平均约 1 小时完成一台人形机器人整机装配。和传统固定工装不同，它靠力控感知实时调整动作来适配不同任务；CTO 唐剑也强调，所有参数优化都在工程师锁定的安全框架内，目前更多是验证技术路线可行，距离大规模商业化量产还有很长的迭代之路。",
+      stats: [["7项", "核心精密装配作业"], ["约1小时", "完成一台整机装配"]],
+      img: "robots_build_robots.jpg",
+      video: "BV1ZAUdztErh", videoTitle: "现场拆解：天轶轮臂给天工 3.0 装电池、压轴承",
+      yt: "mVZqa_GEAP8",
+      ytNote: "XRoboHub: X-Humanoid robots helping build their own kind.",
+      videoEn: "At Beijing's pilot validation platform, a TianYi wheeled-arm robot assembles components of the Tien Kung 3.0 humanoid — seven precision operations including bearing press-fitting, chip insertion and connector assembly.",
+      source: "https://www.stdaily.com/web/2026-12/22/content_633817.html",
+      weight: 97
     },
     {
       id: "robot_boxing", cat: "embodied",
@@ -813,6 +828,7 @@ window.CRP = {
     { date: "2026-11", title: "建筑机器人拿下超亿元融资", desc: "蔚建科技完成超亿元 B 轮融资：抹灰机器人已市场化运营，赛道从「能干活」卷向「易使用」。" },
     { date: "2026-11", title: "151 台机器人齐舞破吉尼斯", desc: "APEC 周的深圳：十天之内，齐舞纪录从智元 110 台刷到 151 台，两度易主。" },
     { date: "2026-11", title: "Robotaxi 前排不再坐人", desc: "小鹏在广州启动主驾无人载客体验，从前排有人到前排无人用了 8 个月。" },
+    { date: "2026-12", title: "机器人开始造机器人", desc: "北京人形中试平台连线：天轶轮臂为具身天工 3.0 完成 7 项精密装配，平均约 1 小时一台整机。" },
     { date: "2026-12", title: "宇树开源机器人技能库", desc: "RobotSkills 上线：一个 Markdown 文件就是一个技能，接入 Agent 真机即用，首发 18 个技能。" },
     { date: "2026-12", title: "客户团队一周完成机器人并线", desc: "领益智造依托智元 Genie Studio，自主完成 AOI 产线部署，从开箱到并线一周，智元未派驻工程师；行业常规约一个月。" },
   ],
